@@ -1,0 +1,75 @@
+.App {
+  display: flex;
+  min-height: 150vh;
+  background: url("https://imgcdn.stablediffusionweb.com/2024/11/16/89d10776-b4d8-4133-a654-e3bdd0492630.jpg")
+    center/cover no-repeat fixed;
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+.main-content {
+  flex: 1;
+  padding: 1rem;
+}
+/* Default theme variables */
+:root {
+  --bg-color: #f5f5f5;
+  --text-color: #000;
+  --card-bg: rgba(255, 255, 255, 0.15);
+  --button-bg: #ffd700;
+  --button-hover: #ffeb3b;
+  --font-size: 16px;
+}
+
+/* Dark Theme */
+body.dark {
+  --bg-color: #1c1c1c;
+  --text-color: #f0f0f0;
+  --card-bg: rgba(50, 50, 50, 0.25);
+}
+
+/* Blue Theme */
+body.blue {
+  --bg-color: #e0f0ff;
+  --text-color: #0a1f44;
+  --card-bg: rgba(173, 216, 230, 0.3);
+}
+
+/* Font Sizes */
+body.font-small {
+  --font-size: 14px;
+}
+
+body.font-medium {
+  --font-size: 16px;
+}
+
+body.font-large {
+  --font-size: 20px;
+}
+
+/* Apply variables */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-size: var(--font-size);
+  transition: all 0.3s ease;
+}
+
+.page {
+  padding: 20px;
+}
+
+.setting-section,
+.card,
+.signup-form,
+.contact-info,
+.additional-content {
+  background: var(--card-bg);
+}
+button {
+  background-color: var(--button-bg);
+}
+button:hover {
+  background-color: var(--button-hover);
+}

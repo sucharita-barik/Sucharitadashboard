@@ -1,0 +1,349 @@
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 350px;
+  max-height: 400px;
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  backdrop-filter: blur(7px);
+}
+
+.signup-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+}
+
+.signup-form input,
+.signup-form textarea {
+  padding: 5px;
+  margin-top: 1px;
+  border-radius: 4px;
+  border:1 solid;
+  outline: black;
+}
+
+.signup-form button {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background-color: #bba40f;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.signup-form button:hover {
+  background-color:darkred;
+}
+
+.success-message {
+  padding: 2rem;
+  background:darkgreen;
+  border-radius: 10px;
+  text-align: center;
+}
+.dashboard-page .summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+  background:transparent;
+}
+
+.dashboard-page .summary-cards .card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1rem;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  backdrop-filter: blur(8px);
+  transition: 0.2s;
+  background: transparent;
+}
+
+.dashboard-page .summary-cards .card:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.dashboard-page .charts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.dashboard-page .chart {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1rem;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
+
+.dashboard-page .recent-activity {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1rem;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
+
+.dashboard-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+
+.dashboard-page table th,
+.dashboard-page table td {
+  padding: 8px;
+  border-bottom: 1px solid #fff;
+  text-align: left;
+  color: #fff;
+}
+
+.dashboard-page table th {
+  background: rgba(255, 255, 255, 0.2);
+}
+.contact-page .company-info {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1rem;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  margin-bottom: 2rem;
+}
+
+.contact-page .contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.contact-page .info-item {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1rem;
+  border-radius: 12px;
+  flex: 1 1 200px;
+  backdrop-filter: blur(8px);
+}
+
+.contact-page .info-item h3 {
+  margin-bottom: 0.5rem;
+}
+
+.contact-page .social-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.contact-page .social-links img {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.2s;
+}
+
+.contact-page .social-links img:hover {
+  transform: scale(1.2);
+}
+
+.contact-page .additional-content {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1rem;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
+
+.contact-page .additional-content ul {
+  margin-top: 0.5rem;
+  padding-left: 1.2rem;
+}
+
+.contact-page .additional-content li {
+  margin-bottom: 0.5rem;
+}
+.settings-page .settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.settings-page .setting-section {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1rem;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
+
+.settings-page .setting-section h3 {
+  margin-bottom: 0.5rem;
+}
+
+.settings-page .setting-section label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.settings-page .setting-section select,
+.settings-page .setting-section input[type="checkbox"] {
+  margin-left: 10px;
+}
+
+.settings-page button[type="submit"] {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  background-color: #ffd700;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.settings-page button[type="submit"]:hover {
+  background-color: #ffeb3b;
+}
+.about-page h1 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-page .section {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
+
+.about-page .section h2 {
+  margin-bottom: 10px;
+}
+
+.about-page .section ul {
+  margin-left: 20px;
+}
+
+.about-page .section ul li {
+  margin-bottom: 5px;
+}
+/* Global layout for all pages */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  transition: all 0.3s ease;
+}
+
+.page {
+  padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  backdrop-filter: blur(8px);
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--text-color, #000);
+  font-weight: bold;
+}
+
+/* Cards / sections */
+.card,
+.section,
+.signup-form,
+.contact-info,
+.additional-content,
+.setting-section {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  margin-bottom: 15px;
+}
+
+/* Flex layout for multiple cards */
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Flex items */
+.flex-item {
+  flex: 1 1 200px; /* Grow, shrink, base width */
+  min-width: 250px;
+}
+
+/* Buttons */
+button {
+  background-color: var(--button-bg, #ffd700);
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--button-hover, #ffeb3b);
+}
+
+/* Media Queries */
+
+/* Mobile Devices */
+@media (max-width: 767px) {
+  .flex-container {
+    flex-direction: column;
+  }
+  .navbar {
+    flex-direction: column;
+  }
+  .flex-item {
+    min-width: 100%;
+  }
+  body {
+    font-size: 14px;
+  }
+}
+
+/* Tablets */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .flex-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .flex-item {
+    flex: 1 1 45%;
+  }
+  body {
+    font-size: 15px;
+  }
+}
+
+/* Laptops / Desktop */
+@media (min-width: 1025px) {
+  .flex-container {
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+  .flex-item {
+    flex: 1 1 30%;
+  }
+  body {
+    font-size: 16px;
+  }
+}
